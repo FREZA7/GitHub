@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Treninzi | Teretana Puls</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <div class="okvir">
+      <a href="index.html" class="logo">PULS<span>.</span></a>
+
+
+      <button class="dugme-meni" id="dugme-meni" aria-label="Otvori meni">&#9776;</button>
+
+      <nav>
+        <ul class="meni" id="meni">
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="treninzi.html" class="aktivna">Treninzi</a></li>
+        <li><a href="treneri.html">Treneri</a></li>
+        <li><a href="rezervacija.html">Rezervacija</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="okvir">
+
+    <section class="naslov-strane">
+      <p class="nadnaslov">Raspored</p>
+      <h2>Grupni treninzi</h2>
+      <p class="uvod">Izaberi vrstu treninga ili potraži po nazivu. Klikom na Rezerviši prelaziš na formu.</p>
+
+      <div class="alati">
+        <div class="filter" id="filter">
+          <button class="aktivan" data-kategorija="sve">Svi</button>
+          <button data-kategorija="snaga">Snaga</button>
+          <button data-kategorija="kardio">Kardio</button>
+          <button data-kategorija="joga">Joga</button>
+          <button data-kategorija="borilacke">Borilačke veštine</button>
+        </div>
+        <input type="search" class="pretraga" id="pretraga" placeholder="Pretraži treninge...">
+      </div>
+
+      <p class="brojac" id="brojac">Prikazano 8 od 8 treninga</p>
+
+
+      <div class="lista-treninga" id="lista-treninga">
+        <article class="kartica" data-kategorija="joga" data-id="1">
+          <span class="oznaka">Joga</span>
+          <h3>Joga za početnike</h3>
+          <ul class="detalji">
+            <li>Ponedeljak, 18:00</li>
+            <li>Trener: Ana Petrović</li>
+            <li>Trajanje: 60 min</li>
+          </ul>
+          <div class="kartica-dno">
+            <span class="cena">800 din</span>
+            <span class="mesta">12 mesta</span>
+          </div>
+          <a href="rezervacija.html" class="dugme">Rezerviši</a>
+        </article>
+        <article class="kartica" data-kategorija="snaga" data-id="2">
+          <span class="oznaka">Snaga</span>
+          <h3>Kružni trening</h3>
+          <ul class="detalji">
+            <li>Utorak, 19:00</li>
+            <li>Trener: Marko Jovanović</li>
+            <li>Trajanje: 50 min</li>
+          </ul>
+          <div class="kartica-dno">
+            <span class="cena">1000 din</span>
+            <span class="mesta">15 mesta</span>
+          </div>
+          <a href="rezervacija.html" class="dugme">Rezerviši</a>
+        </article>
+        <article class="kartica" data-kategorija="kardio" data-id="3">
+          <span class="oznaka">Kardio</span>
+          <h3>Spinning</h3>
+          <ul class="detalji">
+            <li>Sreda, 07:30</li>
+            <li>Trener: Jelena Ilić</li>
+            <li>Trajanje: 45 min</li>
+          </ul>
+          <div class="kartica-dno">
+            <span class="cena">900 din</span>
+            <span class="mesta">20 mesta</span>
+          </div>
+          <a href="rezervacija.html" class="dugme">Rezerviši</a>
+        </article>
+        <article class="kartica" data-kategorija="borilacke" data-id="4">
+          <span class="oznaka">Borilačke veštine</span>
+          <h3>Kik-boks</h3>
+          <ul class="detalji">
+            <li>Četvrtak, 20:00</li>
+            <li>Trener: Nikola Stanković</li>
+            <li>Trajanje: 60 min</li>
+          </ul>
+          <div class="kartica-dno">
+            <span class="cena">1200 din</span>
+            <span class="mesta">10 mesta</span>
+          </div>
+          <a href="rezervacija.html" class="dugme">Rezerviši</a>
+        </article>
+        <article class="kartica" data-kategorija="kardio" data-id="5">
+          <span class="oznaka">Kardio</span>
+          <h3>HIIT</h3>
+          <ul class="detalji">
+            <li>Petak, 18:30</li>
+            <li>Trener: Marko Jovanović</li>
+            <li>Trajanje: 40 min</li>
+          </ul>
+          <div class="kartica-dno">
+            <span class="cena">1000 din</span>
+            <span class="mesta">15 mesta</span>
+          </div>
+          <a href="rezervacija.html" class="dugme">Rezerviši</a>
+        </article>
+        <article class="kartica" data-kategorija="joga" data-id="6">
+          <span class="oznaka">Joga</span>
+          <h3>Power joga</h3>
+          <ul class="detalji">
+            <li>Subota, 10:00</li>
+            <li>Trener: Ana Petrović</li>
+            <li>Trajanje: 60 min</li>
+          </ul>
+          <div class="kartica-dno">
+            <span class="cena">900 din</span>
+            <span class="mesta">12 mesta</span>
+          </div>
+          <a href="rezervacija.html" class="dugme">Rezerviši</a>
+        </article>
+        <article class="kartica" data-kategorija="snaga" data-id="7">
+          <span class="oznaka">Snaga</span>
+          <h3>Funkcionalni trening</h3>
+          <ul class="detalji">
+            <li>Ponedeljak, 20:00</li>
+            <li>Trener: Jelena Ilić</li>
+            <li>Trajanje: 55 min</li>
+          </ul>
+          <div class="kartica-dno">
+            <span class="cena">1000 din</span>
+            <span class="mesta">12 mesta</span>
+          </div>
+          <a href="rezervacija.html" class="dugme">Rezerviši</a>
+        </article>
+        <article class="kartica" data-kategorija="borilacke" data-id="8">
+          <span class="oznaka">Borilačke veštine</span>
+          <h3>Boks za početnike</h3>
+          <ul class="detalji">
+            <li>Subota, 12:00</li>
+            <li>Trener: Nikola Stanković</li>
+            <li>Trajanje: 60 min</li>
+          </ul>
+          <div class="kartica-dno">
+            <span class="cena">1100 din</span>
+            <span class="mesta">10 mesta</span>
+          </div>
+          <a href="rezervacija.html" class="dugme">Rezerviši</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="podnozje">
+    <div class="okvir">
+      <div class="podnozje-kolone">
+        <div>
+          <a href="index.html" class="logo">PULS<span>.</span></a>
+          <p>Teretana u centru grada. Grupni treninzi, iskusni treneri i termini koje rezervišete preko sajta.</p>
+        </div>
+        <div>
+          <h4>Radno vreme</h4>
+          <ul>
+            <li>Pon – Pet: 07:00 – 22:00</li>
+            <li>Subota: 09:00 – 18:00</li>
+            <li>Nedelja: zatvoreno</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontakt</h4>
+          <ul>
+            <li>Bulevar oslobođenja 12</li>
+            <li>011 123 4567</li>
+            <li>info@puls.rs</li>
+          </ul>
+        </div>
+      </div>
+      <p class="autorska">&copy; 2026 Teretana Puls. Primer sa vežbi iz predmeta UUIIS.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Početna | Teretana Puls</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <div class="okvir">
+      <a href="index.html" class="logo">PULS<span>.</span></a>
+
+      <!-- Dugme za meni na telefonu: oživljavamo ga u JS-u -->
+      <button class="dugme-meni" id="dugme-meni" aria-label="Otvori meni">&#9776;</button>
+
+      <nav>
+        <ul class="meni" id="meni">
+        <li><a href="index.html" class="aktivna">Početna</a></li>
+        <li><a href="treninzi.html">Treninzi</a></li>
+        <li><a href="treneri.html">Treneri</a></li>
+        <li><a href="rezervacija.html">Rezervacija</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="okvir">
+        <p class="nadnaslov">Teretana Puls</p>
+        <h1>Trening koji <span>se uklapa</span> u tvoj dan</h1>
+        <p>Grupni treninzi za sve nivoe, od jutarnjeg spinninga do večernjeg kik-boksa. Izaberi trening i rezerviši mesto za manje od minut.</p>
+        <!-- FLEX: dva dugmeta jedno pored drugog; na uskom ekranu drugo prelazi u novi red (flex-wrap). -->
+        <div class="hero-dugmad">
+          <a href="treninzi.html" class="dugme">Pogledaj treninge</a>
+          <a href="rezervacija.html" class="dugme dugme-obrub">Rezerviši termin</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sekcija" id="o-nama">
+      <div class="okvir dva-dela">
+        <div>
+          <p class="nadnaslov">O nama</p>
+          <h2>Više od teretane</h2>
+          <p class="uvod">Puls radi od 2018. godine. Imamo četiri trenera, salu za grupne treninge i prostor sa spravama. Članovi biraju treninge po rasporedu i rezervišu mesto preko sajta, bez zvanja recepcije.</p>
+        </div>
+        <div class="statistika">
+          <div><strong>8</strong><span>grupnih treninga nedeljno</span></div>
+          <div><strong>4</strong><span>trenera</span></div>
+          <div><strong>350+</strong><span>članova</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sekcija sekcija-tamnija">
+      <div class="okvir">
+        <p class="nadnaslov">Zašto Puls</p>
+        <h2>Šta dobijaš</h2>
+        <p class="uvod">Sve što ti treba za redovan trening, na jednom mestu.</p>
+
+        <div class="mreza-3">
+          <div class="prednost">
+            <h3>Treninzi za svaki nivo</h3>
+            <p>Od joge za početnike do HIIT-a. Svaki trening ima jasno naveden nivo i trajanje.</p>
+          </div>
+          <div class="prednost">
+            <h3>Iskusni treneri</h3>
+            <p>Licencirani treneri koji prate tvoj napredak i prilagođavaju vežbe.</p>
+          </div>
+          <div class="prednost">
+            <h3>Rezervacija preko sajta</h3>
+            <p>Vidiš koliko je mesta ostalo i rezervišeš termin u par klikova.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sekcija">
+      <div class="okvir">
+        <p class="nadnaslov">Kako do treninga</p>
+        <h2>Rezervacija u tri koraka</h2>
+        <p class="uvod">Ceo postupak traje kraće od minuta.</p>
+        <div class="mreza-3">
+          <div class="korak">
+            <span class="korak-broj">01</span>
+            <h3>Izaberi trening</h3>
+            <p>Na stranici Treninzi filtriraj po vrsti i pronađi termin koji ti odgovara.</p>
+          </div>
+          <div class="korak">
+            <span class="korak-broj">02</span>
+            <h3>Popuni formu</h3>
+            <p>Unesi ime, kontakt i datum. Sistem proverava da li su podaci ispravni.</p>
+          </div>
+          <div class="korak">
+            <span class="korak-broj">03</span>
+            <h3>Dođi na trening</h3>
+            <p>Rezervacija se čuva u listi Moje rezervacije, gde je možeš i otkazati.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sekcija sekcija-tamnija" id="cesta-pitanja">
+      <div class="okvir">
+        <p class="nadnaslov">Česta pitanja</p>
+        <h2>Imate pitanje?</h2>
+
+        <div class="pitanja">
+          <div class="pitanje">
+            <button class="pitanje-naslov">Da li moram da budem član da bih rezervisao trening?</button>
+            <p class="odgovor">Ne. Pojedinačni trening može da rezerviše svako, a članovi dobijaju popust od 20%.</p>
+          </div>
+          <div class="pitanje">
+            <button class="pitanje-naslov">Kako da otkažem rezervaciju?</button>
+            <p class="odgovor">Na stranici Rezervacija, u listi Moje rezervacije, kliknite na Otkaži pored termina.</p>
+          </div>
+          <div class="pitanje">
+            <button class="pitanje-naslov">Šta da ponesem na prvi trening?</button>
+            <p class="odgovor">Sportsku odeću, patike za unutrašnji prostor, peškir i flašicu vode.</p>
+          </div>
+          <div class="pitanje">
+            <button class="pitanje-naslov">Šta ako je trening popunjen?</button>
+            <p class="odgovor">Kada nema slobodnih mesta, rezervacija nije moguća. Pogledajte drugi termin istog treninga.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="podnozje">
+    <div class="okvir">
+
+      <div class="podnozje-kolone">
+        <div>
+          <a href="index.html" class="logo">PULS<span>.</span></a>
+          <p>Teretana u centru grada. Grupni treninzi, iskusni treneri i termini koje rezervišete preko sajta.</p>
+        </div>
+        <div>
+          <h4>Radno vreme</h4>
+          <ul>
+            <li>Pon – Pet: 07:00 – 22:00</li>
+            <li>Subota: 09:00 – 18:00</li>
+            <li>Nedelja: zatvoreno</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontakt</h4>
+          <ul>
+            <li>Bulevar oslobođenja 12</li>
+            <li>011 123 4567</li>
+            <li>info@puls.rs</li>
+          </ul>
+        </div>
+      </div>
+      <p class="autorska">&copy; 2026 Teretana Puls. Primer sa vežbi iz predmeta UUIIS.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
